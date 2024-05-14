@@ -1,5 +1,3 @@
-# Workshop : Libérez-vous de la dette technique grâce à l'IA et au *refactoring* automatisé
-
 ## Analyse statique initiale avec SonarQube 
 
 ### Démarrage de SonarQube
@@ -48,12 +46,18 @@ docker run -d --name workshopsonar -p 9000:9000 workshopsonar
 
 ### Lancer l'analyse initial avec SonarQube
 
-Avant de lancer l'analyse, assurez-vous que vous avec bien copié **votre token sonar** dans le fichier "build.gradle".
+Avant de lancer l'analyse, assurez-vous que vous avec bien copié **votre token sonar** dans le fichier "build.gradle" ou "pom.xml".
 
 Ensuite, exécutez la commande suivante dans un terminal ouvert au niveau du projet java :
 
 ```
 ./gradlew test dependencyCheckAnalyze sonar
+```
+
+ou 
+
+```
+mvn test dependencyCheckAnalyze sonar:sonar
 ```
 
 L'analyse devrait prendre quelques minutes tout au plus à s'exécuter.
@@ -65,4 +69,4 @@ Vous devriez voir une page qui ressemble à celle-ci :
 
 ## Félicitation !
 
-Vous voila ainsi prêt pour migrer le projet en passant à la prochaine étape : [Migration automatisée avec OpenRewrite](MIGRATION_AUTO_REFACTORING.md)
+Vous voila ainsi prêt pour migrer le projet en passant à la prochaine étape : [Migration automatisée avec Open Rewrite](MIGRATION_AUTO_REFACTORING.md)
