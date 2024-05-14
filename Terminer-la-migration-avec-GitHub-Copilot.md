@@ -176,9 +176,9 @@ Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières
 GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021. Il est limité pour les mise à jour de versions récentes.
 
 
+
 ­<details>
     <summary>Gradle</summary>
-
 À la ligne 56 remplacer la version de MyBatis par: 
 
 ```groovy
