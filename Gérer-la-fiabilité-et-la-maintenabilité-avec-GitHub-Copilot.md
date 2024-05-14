@@ -22,21 +22,16 @@ La configuration est maintenant terminée, si jamais vous ne voyez pas des probl
 
 ### Score au niveau de la sécurité
 #### Retirer Open Rewrite
-
-Pour les problèmes de sécurité dans les dépendances, toutes les failles proviennent du plugin `openrewrite-gradle-plugin` ou `rewrite-maven-plugin`    qui est utilisé pour la migration.
+Pour les problèmes de sécurité dans les dépendances, toutes les failles proviennent du plugin `openrewrite-gradle-plugin` ou `rewrite-maven-plugin` qui est utilisé pour la migration.
 
 Maintenant que nous avons fait la migration, nous pouvons retirer ce plugin du projet en utilisant l'assistant GitHub Copilot pour lui demander de supprimer toute référence à ce projet.
 
 Pour cela, ouvrez le chat de GitHub Copilot et demandez-lui par exemple :
 
+<details>
+    <summary>Gradle</summary>
 ```
 Dans le fichier build.gradle supprime toute référence à rewrite
-```
-
-ou 
-
-```
-Dans le fichier pom.xml supprime toute référence à openrewrite
 ```
 
 La réponse retournée devrait vous avoir retiré toute référence à `openrewrite` soit les lignes suivantes ne devraient plus être là: 
@@ -45,9 +40,43 @@ La réponse retournée devrait vous avoir retiré toute référence à `openrewr
 - `rewrite { activeRecipe("org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2") }`
 - `rewrite("org.openrewrite.recipe:rewrite-spring:5.8.0")`
 
+</details>
+
+<details>
+    <summary>Maven</summary>
+```
+Dans le fichier pom.xml supprime toute référence à openrewrite
+```
+
+La réponse retournée devrait vous avoir retiré toute référence à `openrewrite` soit les lignes suivantes ne devraient plus être là:
+
+```xml
+            <plugin>
+                <groupId>org.openrewrite.maven</groupId>
+                <artifactId>rewrite-maven-plugin</artifactId>
+                <version>5.30.0</version>
+                <configuration>
+                    <activeRecipes>
+                        <recipe>org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2</recipe>
+                    </activeRecipes>
+                </configuration>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.openrewrite.recipe</groupId>
+                        <artifactId>rewrite-spring</artifactId>
+                        <version>5.9.0</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
+```
+</details>
+
 #### Mise à jour de dépendances
 
 Pour l'ensemble des dépendances à mettre à jour, utilisez IntelliJ pour vous aider.
+
+<details>
+    <summary>Gradle</summary>
 
 Exemple : 
 - `org.xerial:sqlite-jdbc`, mettre à jour en cliquant sur la CVE et en sélectionnant la version `3.41.2.2`
@@ -58,6 +87,12 @@ Il restera encore des vulnérabilités non déclarées dans le `build.gradle` à
 implementation 'com.fasterxml.jackson.core:jackson-databind:2.16.0'
 implementation 'com.google.protobuf:protobuf-java:3.21.7'
 ```
+
+</details>
+
+<details>
+    <summary>Maven</summary>
+    
 
 À ce stade, le niveau de sécurité est désormais à `A` !
 
@@ -164,6 +199,11 @@ Il vous proposera alors un code de correction que vous pourrez copier-coller dan
 ## Félicitation !
 
 Les problèmes qui empêchaient le *gating* de passer sont maintenant corrigés. Si vous êtes limités par le temps, exécuter pour admirer votre travail:
+
+```bash
+./gradlew test dependencyCheckAnalyze sonar
+
+ou 
 
 ```bash
 mvn package sonar:sonar

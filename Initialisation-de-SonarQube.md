@@ -57,7 +57,7 @@ Ensuite, exécutez la commande suivante dans un terminal ouvert au niveau du pro
 ou 
 
 ```
-mvn test dependencyCheckAnalyze sonar:sonar
+mvn package sonar:sonar
 ```
 
 L'analyse devrait prendre quelques minutes tout au plus à s'exécuter.
