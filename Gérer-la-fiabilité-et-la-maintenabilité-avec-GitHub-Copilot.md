@@ -1,5 +1,3 @@
-# Workshop: Libérez-vous de la dette technique grâce à l'IA et au *refactoring* automatisé
-
 ## Qualité du code avec GitHub Copilot
 
 Dans cet atelier, nous allons voir comment utiliser GitHub Copilot pour améliorer la qualité du code de notre application.
