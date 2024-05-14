@@ -1,8 +1,6 @@
-# Workshop: Libérez-vous de la dette technique grâce à l'IA et au refactoring automatisé
-
 ## Mise en contexte
 
-Dans cette section, nous allons corriger plusieurs cas relevé par sonarlint qui sont intéressant afin d'explorer plus en profondeur GitHub Copilot.
+Dans cette section, nous allons corriger plusieurs cas relevés par SonarLint qui sont intéressants afin d'explorer plus en profondeur GitHub Copilot.
 
 
 ## Résoudre un cas de complexité cognitive
@@ -14,7 +12,7 @@ Cette méthode est `findUserFeed` dans la classe `ArticleQueryService`.
 
 ### Générer de la documentation
 
-Une bonne chose à faire pour commencer à résoudre le problème est de comprendre ce que fait la méthode. Si malheureusement il n'y a pas de documentation, nous pouvons utiliser Github Copilot pour nous aider à en générer.
+Une bonne chose à faire pour commencer à résoudre le problème est de comprendre ce que fait la méthode. Si malheureusement, il n'y a pas de documentation, nous pouvons utiliser GitHub Copilot pour nous aider à en générer.
 Pour cela, sélectionnez l'ensemble de la méthode `findUserFeed`, faites un clic-droit sur la sélection et choisissez "Generate Docs" dans le menu "GitHub Copilot".
 Le chat devrait vous répondre le bloc de code que vous avez sélectionné, précédé d'un bloc de documentation au format Javadoc.
 Prenez le temps de lire la documentation générée et de la comparer avec ce que fait réellement la méthode.
@@ -22,13 +20,13 @@ Prenez le temps de lire la documentation générée et de la comparer avec ce qu
 ### Réduire la complexité
 
 Pour réduire la complexité de la méthode `findUserFeed`, nous allons demander à GitHub Copilot de la découper en plusieurs méthodes, chacune ayant une responsabilité unique.
-Pour cela, sélectionnez l'ensemble de la méthode `findUserFeed`, ouvrez le chat et demandez lui quelque chose comme:
+Pour cela, sélectionnez l'ensemble de la méthode `findUserFeed`, ouvrez le chat et demandez-lui quelque chose comme :
 
 ```
 /fix reduce cognitive complexity of this method
 ```
 
-Vous devriez obtenir une réponse qui ressemble à ceci:
+Vous devriez obtenir une réponse qui ressemble à ceci :
 
 ```java
 public ArticleDataList findUserFeed(User user, Page page) {
@@ -65,15 +63,15 @@ private void setFollowingAuthors(List<ArticleData> articles, User user) {
 }
 ```
 
-Dans le cadre de l'exercice, c'est nous en préparant le workshop qui avons rendu la méthode complexe, en copiant le contenu des méthodes qui étaient appelées par `findUserFeed` directement dans la méthode.\
+Dans le cadre de l'exercice, c'est nous, en préparant le workshop qui avons rendu la méthode complexe, en copiant le contenu des méthodes qui étaient appelées par `findUserFeed` directement dans la méthode.\
 On peut donc se placer dans un cas ou les méthodes que l'on veut appeler pour réduire la complexité existent déjà. Copilot devrait être capable de les trouver et de les appeler à la place, si on lui mentionne que les méthodes existent déjà.
-On peut donc modifier notre prompt pour utiliser quelque chose de la sorte:
+On peut donc modifier notre prompt pour utiliser quelque chose de la sorte :
 
 ```
 /fix reduce cognitive complexity of this method using existing methods in the class
 ```
 
-Voici le résultat que vous devriez obtenir:
+Voici le résultat que vous devriez obtenir :
 
 ```java
 public ArticleDataList findUserFeed(User user, Page page) {
