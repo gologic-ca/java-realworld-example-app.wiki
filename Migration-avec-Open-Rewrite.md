@@ -21,8 +21,6 @@ Notre environnement est enfin prêt pour lancer la migration de notre applicatio
 
 La configuration de l'outil est déjà faite dans le projet avec le plugin Open Rewrite dans le build.gradle en spécifiant la recette suivante à appliquer.
 
-
-
 ```
 rewrite {
   activeRecipe("org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2")
@@ -40,7 +38,7 @@ Déclenchez la tâche de migration en exécutant la tâche suivante :
 <details>
     <summary>Maven</summary>
 
-Pour Maven, après la ligne 273 du `pom.xml`, ajoutez :
+Pour Maven, après la ligne 261 du `pom.xml`, ajoutez :
 
 ```xml
             <plugin>
