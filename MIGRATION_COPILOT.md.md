@@ -239,7 +239,7 @@ Une fois faites, vous pouvez retourner sur la page "overview" du serveur sonar, 
 
 Vous devriez voir une page qui ressemble à celle-ci:
 
-[![Analyse Sonar](analyse-sonar-post-migration.png)](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/analyse-sonar-post-migration.png)
+![Analyse Sonar](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/analyse-sonar-post-migration.png)
 
 ## Félicitation !
 
