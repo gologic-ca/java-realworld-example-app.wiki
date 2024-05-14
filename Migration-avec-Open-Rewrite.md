@@ -16,7 +16,7 @@ pour une multitude de frameworks et de langages de programmation (Java, Terrafor
 
 Notre environnement est enfin prêt pour lancer la migration de notre application vers Spring Boot 3. Pour cela, nous allons utiliser Open Rewrite, un outil de *refactoring* automatisé qui nous permettra de migrer notre application en quelques étapes simples.
 
-La configuration de l'outil est déjà faite dans le projet avec le plugin Open Rewrite dans le build.gradle en spécifiant la recette suivante à appliquer : 
+La configuration de l'outil est déjà faite dans le projet avec le plugin Open Rewrite dans le build.gradle en spécifiant la recette suivante à appliquer.
 
 ```
 rewrite {
@@ -30,6 +30,28 @@ Déclenchez la tâche de migration en exécutant la tâche suivante :
 ./gradlew rewriteRun
 ```
 
+Pour Maven, après la ligne 273 du `pom.xml`, ajoutez :
+
+```xml
+            <plugin>
+                <groupId>org.openrewrite.maven</groupId>
+                <artifactId>rewrite-maven-plugin</artifactId>
+                <version>5.30.0</version>
+                <configuration>
+                    <activeRecipes>
+                        <recipe>org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2</recipe>
+                    </activeRecipes>
+                </configuration>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.openrewrite.recipe</groupId>
+                        <artifactId>rewrite-spring</artifactId>
+                        <version>5.9.0</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
+```
+
 ### Build du projet après la migration
 
 Lorsque la migration a été complétée avec succès, nous allons essayer de build le projet migré vers Spring Boot 3.
@@ -38,6 +60,12 @@ Pour cela, exécutez la commande suivante :
 
 ```
 ./gradlew clean build
+```
+
+ou
+
+```
+mvn rewrite:run
 ```
 
 À ce stade, vous avez des erreurs de compilation, car les recettes de migration appliquées modifient le code par rapport aux versions des cadres de travail utilisés, mais Open Rewrite ne peut pas migrer le code spécifique à l'application.
