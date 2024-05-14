@@ -16,7 +16,12 @@ pour une multitude de frameworks et de langages de programmation (Java, Terrafor
 
 Notre environnement est enfin prêt pour lancer la migration de notre application vers Spring Boot 3. Pour cela, nous allons utiliser Open Rewrite, un outil de *refactoring* automatisé qui nous permettra de migrer notre application en quelques étapes simples.
 
+<details>
+    <summary>Gradle</summary>
+
 La configuration de l'outil est déjà faite dans le projet avec le plugin Open Rewrite dans le build.gradle en spécifiant la recette suivante à appliquer.
+
+
 
 ```
 rewrite {
@@ -29,6 +34,11 @@ Déclenchez la tâche de migration en exécutant la tâche suivante :
 ```
 ./gradlew rewriteRun
 ```
+
+</details>
+
+<details>
+    <summary>Maven</summary>
 
 Pour Maven, après la ligne 273 du `pom.xml`, ajoutez :
 
@@ -51,6 +61,10 @@ Pour Maven, après la ligne 273 du `pom.xml`, ajoutez :
                 </dependencies>
             </plugin>
 ```
+</details>
+
+
+
 
 ### Build du projet après la migration
 
