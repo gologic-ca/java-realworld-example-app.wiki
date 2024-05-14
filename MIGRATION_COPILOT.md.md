@@ -174,7 +174,7 @@ Vous pouvez suivre sa proposition ou directement remplacez la méthode par ce co
 
 Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières versions automatiquement, cela reste une opération manuelle.
 
-[!TIP]
+> [!TIP]
 GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021. Il est limité pour les mise à jour de versions récentes.
 
 #### Maven 
