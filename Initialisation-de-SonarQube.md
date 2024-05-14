@@ -69,4 +69,4 @@ Vous devriez voir une page qui ressemble à celle-ci :
 
 ## Félicitation !
 
-Vous voila ainsi prêt pour migrer le projet en passant à la prochaine étape : [Migration automatisée avec Open Rewrite](MIGRATION_AUTO_REFACTORING.md)
+Vous voila ainsi prêt pour migrer le projet en passant à la prochaine étape : [Migration automatisée avec Open Rewrite](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Migration-avec-Open-Rewrite)
