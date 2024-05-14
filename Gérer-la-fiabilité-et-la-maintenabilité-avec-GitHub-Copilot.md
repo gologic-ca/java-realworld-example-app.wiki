@@ -71,7 +71,7 @@ Nous allons régler plusieurs problèmes de maintenabilité dans le fichier `Pro
 
 Nous allons tout d'abord régler le problème de la méthode profileResponse à la ligne 70. Sélectionner le message d'erreur de SonarLint comme sur la capture d'écran suivante: 
 
-![profileApi](profileApi.png)
+![profileApi](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/profileApi.png)
 
 Dans le chat de GitHub Copilot, copier le message de cette façon : 
 
