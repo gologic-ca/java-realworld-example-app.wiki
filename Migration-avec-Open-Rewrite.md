@@ -72,4 +72,4 @@ mvn rewrite:run
 
 ## Félicitation !
 
-Vous voila ainsi prêt pour finaliser la migration du projet en passant à la prochaine étape : [Fixer la migration avec GitHub Copilot](MIGRATION_COPILOT.md)
+Vous voila ainsi prêt pour finaliser la migration du projet en passant à la prochaine étape : [Fixer la migration avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Terminer-la-migration-avec-GitHub-Copilot)
