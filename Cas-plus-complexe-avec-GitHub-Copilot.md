@@ -189,5 +189,11 @@ Ici, nous avons un exemple avec lequel les deux outils peuvent travailler ensemb
 Vous avez maintenant une application beaucoup plus robuste et votre équipe a compris comment utiliser adéquatement GitHub Copilot pour améliorer la qualité du code. Si vous avez du temps, vous pouvez exécuter pour admirer votre travail :
 
 ```bash
-mvn install sonar:sonar
+./gradlew test dependencyCheckAnalyze sonar 
+```
+
+ou
+
+```bash
+mvn package sonar:sonar
 ```
