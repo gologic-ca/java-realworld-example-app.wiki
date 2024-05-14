@@ -1,22 +1,22 @@
 ## Mise en contexte
-[OpenRewrite](https://github.com/openrewrite) est un outil maintenu par l'entreprise [Moderne](https://www.moderne.io/) et permet d'opérer des transformations sur votre code source. 
+[Open Rewrite](https://github.com/openrewrite) est un outil maintenu par l'entreprise [Moderne](https://www.moderne.io/) et permet d'opérer des transformations sur votre code source. 
 
-L'outil transforme le code source dans un arbre de syntaxe abstraite ce qui lui permet de se déplacer dans les différentes parties du code et d'appliquer des transformations.
+L'outil transforme le code source dans un arbre de syntaxe abstraite, ce qui lui permet de se déplacer dans les différentes parties du code et d'appliquer des transformations.
 
-![lst](image.png)
+![lst](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/lst.png)
 
 L'outil utilise un concept de recette à appliquer sur le code source. La communauté de développeur contribue énormément à l'amélioration des recettes ce qui rend les transformations extrêmement robustes et fiables. 
 
 > [!NOTE]
 ­Il existe actuellement plus de 1000 recettes disponibles 
-pour une multitude de frameworks et de langages de  programmation( Java, Terraform, Python, etc).
+pour une multitude de frameworks et de langages de programmation (Java, Terraform, Python, etc).
 
 
-## Migration automatisé avec OpenRewrite vers Springboot 3.x
+## Migration automatisée avec Open Rewrite vers Spring Boot 3.x
 
-Notre environnement est enfin prêt pour lancer la migration de notre application vers Springboot 3. Pour cela, nous allons utiliser OpenRewrite, un outil de refactoring automatisé qui nous permettra de migrer notre application en quelques étapes simples.
+Notre environnement est enfin prêt pour lancer la migration de notre application vers Spring Boot 3. Pour cela, nous allons utiliser Open Rewrite, un outil de *refactoring* automatisé qui nous permettra de migrer notre application en quelques étapes simples.
 
-La configuration de l'outil est déjà faite dans le projet avec le plugin OpenRewrite dans le build.gradle en spécifiant la recette suivante à appliquer: 
+La configuration de l'outil est déjà faite dans le projet avec le plugin Open Rewrite dans le build.gradle en spécifiant la recette suivante à appliquer : 
 
 ```
 rewrite {
