@@ -62,4 +62,4 @@ mvn install
 
 ## Félicitation !
 
-Vous voila ainsi prêt pour le workshop en passant à la prochaine étape: [Analyse SonarQube initiale](INITAL_SAST.md)
+Vous voila ainsi prêt pour le workshop en passant à la prochaine étape : [Analyser SonarQube initiale](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Initialisation-de-SonarQube)
