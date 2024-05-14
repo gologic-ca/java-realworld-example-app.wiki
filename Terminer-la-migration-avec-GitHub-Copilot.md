@@ -241,4 +241,4 @@ Vous devriez voir une page qui ressemble à celle-ci:
 
 ## Félicitation !
 
-Vous voila ainsi prêt pour améliorer les standards de qualité du code en passant à la prochaine étape: [Qualité du code avec GitHub Copilot](BUGS_COPILOT.md)
+Vous voila ainsi prêt pour améliorer les standards de qualité du code en passant à la prochaine étape: [Qualité du code avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/wiki/G%C3%A9rer-la-fiabilit%C3%A9-et-la-maintenabilit%C3%A9-avec-GitHub-Copilot)
