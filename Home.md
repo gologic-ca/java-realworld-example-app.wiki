@@ -9,11 +9,11 @@ Cet atelier vise à explorer comment intégrer efficacement les principes du Cle
 
 Nous allons découvrir comment ces outils peuvent aider à maintenir un code propre tout au long du cycle de développement, favorisant ainsi la lisibilité, la maintenabilité et la qualité globale du projet.
 
-Étapes:
+Étapes :
 
-[Build initial](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/INITAL_BUILD.md)
-[Analyser SonarQube initiale](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/INITAL_SAST.md)
-[Migration automatisé avec OpenRewrite](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/MIGRATION_AUTO_REFACTORING.md)
-[Fixer la migration avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/MIGRATION_COPILOT.md)
-[Qualité du code avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/BUGS_COPILOT.md)
-["Clean as you code" avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/COMPLEXITY.md)
+- [Build initial](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/INITAL_BUILD.md)
+- [Analyser SonarQube initiale](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/INITAL_SAST.md)
+- [Migration automatisé avec OpenRewrite](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/MIGRATION_AUTO_REFACTORING.md)
+- [Fixer la migration avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/MIGRATION_COPILOT.md)
+- [Qualité du code avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/BUGS_COPILOT.md)
+- ["Clean as you code" avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/COMPLEXITY.md)
