@@ -1,5 +1,3 @@
-# Workshop: Libérez-vous de la dette technique grâce à l'IA et au refactoring automatisé
-
 ## Fixer la migration avec GitHub Copilot
 
 Dans cette partie de l'atelier, vous allez corriger les erreurs de migration en utilisant les capacités de l'assistant AI Github Copilot directement dans l'IDE  IntelliJ.
