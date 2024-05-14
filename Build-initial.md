@@ -1,5 +1,3 @@
-# Workshop: Libérez-vous de la dette technique grâce à l'IA et au refactoring automatisé
-
 ## Prérequis
 
 Cette étape est destinée à vous aider à préparer votre environnement pour le workshop. 
