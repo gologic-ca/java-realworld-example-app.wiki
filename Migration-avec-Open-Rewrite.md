@@ -79,7 +79,7 @@ Pour cela, exécutez la commande suivante :
 ou
 
 ```
-mvn rewrite:run
+./mvnw rewrite:run
 ```
 
 À ce stade, vous avez des erreurs de compilation, car les recettes de migration appliquées modifient le code par rapport aux versions des cadres de travail utilisés, mais Open Rewrite ne peut pas migrer le code spécifique à l'application.

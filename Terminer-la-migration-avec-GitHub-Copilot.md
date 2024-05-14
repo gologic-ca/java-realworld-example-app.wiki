@@ -214,7 +214,7 @@ Ensuite compilez le projet avec la commande suivante:
 ou
 
 ```
-mvn compile
+./mvnw compile
 ```
 
 Avec tous ces changements vous devriez pouvoir build le projet sans erreurs !
@@ -230,7 +230,7 @@ Lancez une nouvelle analyse Sonar après la migration pour voir la qualité du c
 ou
 
 ```
-mvn package sonar:sonar
+./mvnw package sonar:sonar
 ```
 
 Une fois faites, vous pouvez retourner sur la page "overview" du serveur sonar, et les données de l'analyse devraient être disponibles.

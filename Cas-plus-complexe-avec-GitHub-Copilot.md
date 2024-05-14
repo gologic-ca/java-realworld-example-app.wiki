@@ -193,5 +193,5 @@ Vous avez maintenant une application beaucoup plus robuste et votre équipe a co
 ou
 
 ```bash
-mvn package sonar:sonar
+./mvnw package sonar:sonar
 ```

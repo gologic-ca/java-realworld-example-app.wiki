@@ -43,7 +43,7 @@ Valider la bonne exécution de Gradle Wrapper ou Maven, ainsi que la version de 
 ou 
 
 ```shell
-mvn version
+./mvnw version
 ```
 
 ## Valider la compilation du projet
@@ -57,7 +57,7 @@ Par la suite, vous devez exécuter la commande :
 ou 
 
 ```shell
-mvn install
+./mvnw install
 ```
 
 ## Félicitation !

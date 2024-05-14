@@ -92,7 +92,7 @@ implementation 'com.google.protobuf:protobuf-java:3.21.7'
 
 <details>
     <summary>Maven</summary>
-    
+
 
 À ce stade, le niveau de sécurité est désormais à `A` !
 
@@ -206,7 +206,7 @@ Les problèmes qui empêchaient le *gating* de passer sont maintenant corrigés.
 ou 
 
 ```bash
-mvn package sonar:sonar
+./mvnw package sonar:sonar
 ```
 
 Sinon, on peut passer à l'étape suivante, où nous allons faire des exercices pour améliorer encore plus la qualité du code : ["Clean as you code" avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Cas-plus-complexe-avec-GitHub-Copilot)
