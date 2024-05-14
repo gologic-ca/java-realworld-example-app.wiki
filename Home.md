@@ -11,9 +11,9 @@ Nous allons découvrir comment ces outils peuvent aider à maintenir un code pro
 
 Étapes :
 
-- [Build initial](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/INITAL_BUILD.md)
-- [Analyser SonarQube initiale](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/INITAL_SAST.md)
-- [Migration automatisée avec OpenRewrite](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/MIGRATION_AUTO_REFACTORING.md)
-- [Fixer la migration avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/MIGRATION_COPILOT.md)
-- [Qualité du code avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/BUGS_COPILOT.md)
-- ["Clean as you code" avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/blob/master/docs/COMPLEXITY.md)
+- [Build initial](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Build-initial)
+- [Analyser SonarQube initiale](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Initialisation-de-SonarQube)
+- [Migration automatisée avec OpenRewrite](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Migration-avec-Open-Rewrite)
+- [Fixer la migration avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Terminer-la-migration-avec-GitHub-Copilot)
+- [Qualité du code avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/wiki/G%C3%A9rer-la-fiabilit%C3%A9-et-la-maintenabilit%C3%A9-avec-GitHub-Copilot)
+- ["Clean as you code" avec GitHub Copilot](https://github.com/gologic-ca/Workshop-dette-technique/wiki/Cas-plus-complexe-avec-GitHub-Copilot)
