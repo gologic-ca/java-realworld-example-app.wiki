@@ -167,11 +167,11 @@ Vous pouvez suivre sa proposition ou directement remplacez la méthode par ce co
 **Attention: n'oubliez pas de supprimer l'ancienne méthode `public DataFetcherExceptionHandlerResult onException` !**
 
 ### Correction des tests
+> [!INFO]
+GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021. Il est limité pour les mise à jour de versions récentes.
 
 À cette étape, si vous lancez un build, vous devriez avoir des erreurs lors de l'exécution des tests. Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières versions automatiquement, cela reste une opération manuelle.
 
-> [!TIP]
-GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021. Il est limité pour les mise à jour de versions récentes.
 
 
 <details>
