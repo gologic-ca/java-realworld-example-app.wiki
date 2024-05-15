@@ -170,23 +170,10 @@ Vous pouvez suivre sa proposition ou directement remplacez la méthode par ce co
 > [!TIP]
 GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021. Il est limité pour les mise à jour de versions récentes.
 
-À cette étape, si vous lancez un build, vous devriez avoir des erreurs lors de l'exécution des tests. 
+À cette étape, si vous lancez un build, vous devriez avoir des erreurs lors de l'exécution des tests. Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières versions automatiquement, cela reste une opération manuelle.
 
 <details>
     <summary>Gradle</summary>
-```
-Dans le fichier build.gradle supprime toute référence à rewrite
-```
-
-La réponse retournée devrait vous avoir retiré toute référence à `openrewrite` soit les lignes suivantes ne devraient plus être là: 
-
-- `id "org.openrewrite.rewrite" ...`
-- `rewrite { activeRecipe("org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2") }`
-- `rewrite("org.openrewrite.recipe:rewrite-spring:5.8.0")`
-
-</details>
-
-Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières versions automatiquement, cela reste une opération manuelle.
 
   À la ligne 56 remplacer la version de MyBatis par: 
 
@@ -207,6 +194,8 @@ Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières
   ```yaml
       testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:3.0.3'
   ```
+</details>
+
 
 
 <details>
