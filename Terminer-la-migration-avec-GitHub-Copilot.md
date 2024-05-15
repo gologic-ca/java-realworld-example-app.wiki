@@ -177,38 +177,38 @@ GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021.
 
 
 ­<details>
-    <summary>Gradle</summary>
-À la ligne 56 remplacer la version de MyBatis par: 
+  <summary>Gradle</summary>
 
-```groovy
-    implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.3'
-```
-vous pouvez remplaçer le bloc de code 69 à 76 avec la version de rest assured 5.4.0:
+  À la ligne 56 remplacer la version de MyBatis par: 
 
-```groovy
-    testImplementation 'io.rest-assured:rest-assured:5.4.0'
-    testImplementation 'io.rest-assured:json-path:5.4.0'
-    testImplementation 'io.rest-assured:xml-path:5.4.0'
-    testImplementation 'io.rest-assured:spring-mock-mvc:5.4.0'
-```
+  ```groovy
+      implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.3'
+  ```
+  vous pouvez remplaçer le bloc de code 69 à 76 avec la version de rest assured 5.4.0:
 
-Finalement à la ligne 76 remplacer la version de MyBatis Test par: 
+  ```groovy
+      testImplementation 'io.rest-assured:rest-assured:5.4.0'
+      testImplementation 'io.rest-assured:json-path:5.4.0'
+      testImplementation 'io.rest-assured:xml-path:5.4.0'
+      testImplementation 'io.rest-assured:spring-mock-mvc:5.4.0'
+  ```
 
-```groovy
-    testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:3.0.3'
-```
+  Finalement à la ligne 76 remplacer la version de MyBatis Test par: 
+
+  ```groovy
+      testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:3.0.3'
+  ```
 </details>
 
 <details>
-    <summary>Maven</summary>
+  <summary>Maven</summary>
 
-À la ligne 25 remplacer la version de MyBatis par: 
+  À la ligne 25 remplacer la version de MyBatis par: 
 
-```xml
-<mybatis.version>3.0.3</mybatis.version>
-```
+  ```xml
+  <mybatis.version>3.0.3</mybatis.version>
+  ```
 </details>
-
 
 
 Ensuite compilez le projet avec la commande suivante:
