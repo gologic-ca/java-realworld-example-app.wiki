@@ -176,26 +176,6 @@ Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières
 
 ­<details>
   <summary>Gradle</summary>
-
-  À la ligne 56 remplacer la version de MyBatis par: 
-
-  ```groovy
-      implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.3'
-  ```
-  vous pouvez remplaçer le bloc de code 69 à 76 avec la version de rest assured 5.4.0:
-
-  ```groovy
-      testImplementation 'io.rest-assured:rest-assured:5.4.0'
-      testImplementation 'io.rest-assured:json-path:5.4.0'
-      testImplementation 'io.rest-assured:xml-path:5.4.0'
-      testImplementation 'io.rest-assured:spring-mock-mvc:5.4.0'
-  ```
-
-  Finalement à la ligne 76 remplacer la version de MyBatis Test par: 
-
-  ```groovy
-      testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:3.0.3'
-  ```
 </details>
 
 <details>
