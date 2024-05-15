@@ -4,18 +4,12 @@ Dans cette section, nous allons corriger plusieurs cas relevés par SonarLint qu
 
 
 ## Résoudre un cas de complexité cognitive
-Un cas de complexité cognitive apparaît lorsqu'une méthode ou une classe est trop complexe à comprendre. Cela peut être dû à une longue liste de paramètres, une longue liste d'instructions, des conditions imbriquées, etc.
-À terme cela peut rendre le code difficile à maintenir et à faire évoluer.
+Un cas de complexité cognitive survient lorsqu'une méthode ou une classe est trop complexe à comprendre, souvent à cause de nombreux paramètres, instructions, ou conditions imbriquées. Cela rend le code difficile à maintenir et à faire évoluer.
 
-Pour les besoins du workshop, nous avons modifié une méthode pour la rendre volontairement trop complexe et faire en sorte que SonarQube relève une amélioration.
-Cette méthode est `findUserFeed` dans la classe `ArticleQueryService`.
-
+Pour ce workshop, nous avons volontairement complexifié une méthode pour que SonarQube suggère des améliorations. La méthode en question est `findUserFeed` dans la classe `ArticleQueryService`.
 ### Générer de la documentation
 
-Une bonne chose à faire pour commencer à résoudre le problème est de comprendre ce que fait la méthode. Si malheureusement, il n'y a pas de documentation, nous pouvons utiliser GitHub Copilot pour nous aider à en générer.
-Pour cela, sélectionnez l'ensemble de la méthode `findUserFeed`, faites un clic-droit sur la sélection et choisissez "Generate Docs" dans le menu "GitHub Copilot".
-Le chat devrait vous répondre le bloc de code que vous avez sélectionné, précédé d'un bloc de documentation au format Javadoc.
-Prenez le temps de lire la documentation générée et de la comparer avec ce que fait réellement la méthode.
+Pour résoudre ce problème, il est important de comprendre ce que fait la méthode. Si elle manque de documentation, nous pouvons utiliser GitHub Copilot pour en générer. Sélectionnez la méthode `findUserFeed`, faites un clic droit et choisissez "Generate Docs" dans le menu "GitHub Copilot". Le chat fournira alors un bloc de documentation au format Javadoc. Lisez cette documentation et comparez-la avec le fonctionnement réel de la méthode.
 
 ### Réduire la complexité
 
@@ -63,9 +57,9 @@ private void setFollowingAuthors(List<ArticleData> articles, User user) {
 }
 ```
 
-Dans le cadre de l'exercice, c'est nous, en préparant le workshop qui avons rendu la méthode complexe, en copiant le contenu des méthodes qui étaient appelées par `findUserFeed` directement dans la méthode.\
-On peut donc se placer dans un cas ou les méthodes que l'on veut appeler pour réduire la complexité existent déjà. Copilot devrait être capable de les trouver et de les appeler à la place, si on lui mentionne que les méthodes existent déjà.
-On peut donc modifier notre prompt pour utiliser quelque chose de la sorte :
+Dans cet exercice, nous avons volontairement complexifié la méthode findUserFeed en copiant le contenu des méthodes qu'elle appelait directement dans la méthode. Cela nous place dans une situation où les méthodes nécessaires pour réduire la complexité existent déjà. GitHub Copilot devrait pouvoir les trouver et les appeler si nous lui indiquons qu'elles existent déjà.
+
+Modifiez votre prompt pour inclure cette information, par exemple :
 
 ```
 /fix reduce cognitive complexity of this method using existing methods in the class
