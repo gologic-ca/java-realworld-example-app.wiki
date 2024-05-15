@@ -178,7 +178,6 @@ GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021.
 
 ­<details>
     <summary>Gradle</summary>
-
 À la ligne 56 remplacer la version de MyBatis par: 
 
 ```groovy
@@ -208,7 +207,6 @@ Finalement à la ligne 76 remplacer la version de MyBatis Test par:
 ```xml
 <mybatis.version>3.0.3</mybatis.version>
 ```
-
 </details>
 
 
