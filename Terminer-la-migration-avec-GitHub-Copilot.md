@@ -172,11 +172,42 @@ GitHub Copilot à l'heure actuelle est entrainé sur des données jusqu'en 2021.
 
 À cette étape, si vous lancez un build, vous devriez avoir des erreurs lors de l'exécution des tests. 
 
+<details>
+    <summary>Gradle</summary>
+```
+Dans le fichier build.gradle supprime toute référence à rewrite
+```
+
+La réponse retournée devrait vous avoir retiré toute référence à `openrewrite` soit les lignes suivantes ne devraient plus être là: 
+
+- `id "org.openrewrite.rewrite" ...`
+- `rewrite { activeRecipe("org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2") }`
+- `rewrite("org.openrewrite.recipe:rewrite-spring:5.8.0")`
+
+</details>
+
 Malheureusement, GitHub Copilot ne peut pas encore mettre à jour les dernières versions automatiquement, cela reste une opération manuelle.
 
-­<details>
-  <summary>Gradle</summary>
-</details>
+  À la ligne 56 remplacer la version de MyBatis par: 
+
+  ```yaml
+      implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.3'
+  ```
+  vous pouvez remplaçer le bloc de code 69 à 76 avec la version de rest assured 5.4.0:
+
+  ```yaml
+      testImplementation 'io.rest-assured:rest-assured:5.4.0'
+      testImplementation 'io.rest-assured:json-path:5.4.0'
+      testImplementation 'io.rest-assured:xml-path:5.4.0'
+      testImplementation 'io.rest-assured:spring-mock-mvc:5.4.0'
+  ```
+
+  Finalement à la ligne 76 remplacer la version de MyBatis Test par: 
+
+  ```yaml
+      testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:3.0.3'
+  ```
+
 
 <details>
   <summary>Maven</summary>
